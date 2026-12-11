@@ -25,8 +25,8 @@ python task_manager.py         # terminal
 Python 3.9+ required. On Windows, run as Administrator to end processes of other users.
 
 ## Deliverables
-- Demo video: `demo/demo.mp4`
-- Report: `report/Task Manager Report.docx` (includes team members' names and IDs)
+- Demo video: `demo.mp4`
+- Report: `Task Manager Report.docx` (includes team members' names and IDs)
 
 ## Team
 Course: Operating Systems (OS) - Instructor: Dr. Fatma Sakr - Egyptian Chinese University
